@@ -1,0 +1,25 @@
+﻿ENGLISH IN ACTION 2027 • 7 apostilas e 70 apresentações | Firebase Hosting
+
+Extraia todo o ZIP. No Windows, abra o terminal na pasta que contém firebase.json e public.
+O arquivo de configuração já está pronto. Não é preciso executar firebase init.
+
+1. Se ainda não tiver a CLI do Firebase, instale o Node.js LTS e execute
+npm install -g firebase-tools
+
+2. Entre na conta e consulte os IDs dos projetos
+firebase login
+firebase projects:list
+
+3. Para testar localmente, execute
+firebase emulators:start --only hosting --project demo-english-in-action
+Abra http://127.0.0.1:5087 e use Ctrl+C para encerrar o teste.
+
+4. Para publicar, substitua SEU_ID_DO_PROJETO pelo ID real e confira o destino antes de executar
+firebase deploy --only hosting --project SEU_ID_DO_PROJETO
+
+A publicação atualiza o site padrão de Hosting do projeto escolhido. O conteúdo de public, inclusive os gabaritos incorporados, ficará acessível a quem tiver o endereço. O pacote não inclui controle de acesso.
+A CLI informa a URL ao concluir. Mantenha a estrutura de pastas dentro de public.
+Para uso sem internet, mantenha a pasta public extraída e abra index.html localmente.
+
+https://firebase.google.com/docs/hosting/quickstart
+https://firebase.google.com/docs/cli
